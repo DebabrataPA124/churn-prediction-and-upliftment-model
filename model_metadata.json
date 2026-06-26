@@ -1,0 +1,14 @@
+{
+  "model_type": "VotingClassifier (XGBoost + RandomForest + ExtraTrees)",
+  "features": ["age", "monthly_spend", "satisfaction_score"],
+  "feature_ranges": {
+    "age": {"min": 18, "max": 75},
+    "monthly_spend": {"min": 10, "max": 2489},
+    "satisfaction_score": {"min": 1, "max": 5}
+  },
+  "preprocessing": ["StandardScaler", "SMOTE (training only)"],
+  "target": "churn",
+  "dataset": "churn_uplift_synthetic_dataset (2).csv",
+  "dataset_rows": 3535,
+  "notes": "Model trained on 3 behavioral features. Ensemble uses soft voting."
+}
